@@ -1,6 +1,29 @@
 # Restore Hope Inc.
 
-Description about our project here!
+The Restore Hope Mentorship Hub is a web application developed as 
+part of the Hack4Impact Bootcamp at the University of Maryland. 
+The project is a simulated nonprofit software development experience 
+inspired by Restore Hope for Women's mission and mentorship needs.
+
+The platform provides a centralized space for administrators, mentors, 
+and mentees to manage mentorship pairings, set goals, assign action 
+items, log meetings, and track progress. Administrators can facilitate 
+mentor-mentee matching based on shared interests and availability.
+
+Built using React, TypeScript, Tailwind CSS, Firebase Authentication, 
+and Cloud Firestore, the project demonstrates full-stack development, 
+database management, role-based access control, and collaborative 
+software engineering.
+
+The purpose of this project is to provide bootcamp participants with 
+hands-on experience developing technology for nonprofit organizations 
+while practicing Agile development, technical collaboration, and 
+user-centered design.
+
+**Disclaimer:** This project was developed independently for 
+educational purposes. Restore Hope for Women was not involved in 
+its development, is not aware of the project, and has not officially 
+endorsed or adopted the application.
 
 
 ## Team
@@ -18,11 +41,9 @@ Description about our project here!
 
 | Role | Features |
 | --- | --- |
-| Admin | *ADD ADMIN FEATURES HERE* |
-| Mentor | *ADD MENTOR FEATURES HERE* |
-| Mentee | *ADD MENTEE FEATURES HERE* |
-
-OPTIONAL -- What is something all these individuals have in common? (such as similar login, firebase auth, etc.)
+| Admin |  Manage mentors and mentees, create and manage pairings, filter potential matches by shared interests and availability, assign action items, and monitor mentorship progress.|
+| Mentor | Manage personal profile, view assigned mentee, create and manage goals, assign action items, log mentorship meetings, and track mentee progress. |
+| Mentee | Manage personal profile, view assigned mentor, create and track goals when paired, view assigned action items, and monitor personal progress. |
 
 ## Local setup
 
@@ -66,9 +87,11 @@ DIRECTIONS ON ACCOUNT SETUP HERE
 
 ## Verify the main workflow
 
-1. Description about Admin tasks ----
-2. Description about Mentor tasks ----
-3. Description about Mentee tasks ----
+1. **Admin:** Log in to the admin dashboard, view registered mentors and mentees, filter potential matches by shared interests and availability, create a pairing, and assign action items.
+
+2. **Mentor:** Log in to the mentor dashboard, update your profile, view your assigned mentee, create goals and action items, log meetings, and track mentorship progress.
+
+3. **Mentee:** Log in to the mentee dashboard, update your profile, view your assigned mentor, access assigned action items, create goals once paired, and track your progress.
 
 ## npm scripts
 
@@ -82,21 +105,19 @@ THESE ARE EXAMPLES!! Check what scripts we use
 
 ## Firestore
 
-The Firestore database uses ____ collections:
+The Firestore database uses four collections:
 
 | Collection | Contents |
 | --- | --- |
-| `users` | Add contents here |
-| `actionItems` | Add contents here |
-| `goals` | Add contents here |
-| `meetings` | Add contents here |
+| `users` | User profiles, authentication UIDs, assigned roles (admin, mentor, or mentee), contact information, interests, availability, and mentorship pairing information. |
+| `actionItems` | Assigned tasks, task descriptions, due dates, completion statuses, and associated mentorship pairings. |
+| `goals` | Mentorship goals, goal descriptions, target dates, progress, and associated users. |
+| `meetings` | Mentorship meeting records, meeting dates, descriptions, and associated mentors and mentees. |
 
 ## About our Code
 
 | Path | Contents |
 | --- | --- |
-| `src/App.tsx` | Routes and Description of App.tsx here *** |
-| `src/pages/` | Description of pages here *** |
-| `src/components/` | Description of components *** |
-
-## Add ANYTHING ELSE if necessary
+| `src/App.tsx` | Defines application routes, manages navigation between pages, and handles role-based access and protected routes. |
+| `src/pages/` | Contains the application's main pages, including login, signup, user profiles, registration, admin dashboard, mentor-mentee matching, goals, and action items. |
+| `src/components/` | Contains reusable UI components, including navigation bars, buttons, forms, cards, filters, and progress indicators used throughout the application. |
