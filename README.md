@@ -17,7 +17,7 @@ software engineering.
 
 The purpose of this project is to provide bootcamp participants with 
 hands-on experience developing technology for nonprofit organizations 
-while practicing Agile development, technical collaboration, and 
+while practicing technical collaboration and 
 user-centered design.
 
 **Disclaimer:** This project was developed independently for 
@@ -82,7 +82,14 @@ npm run dev
 
 Open the local URL printed by Vite (`http://localhost:5173`). 
 
-DIRECTIONS ON ACCOUNT SETUP HERE
+### 4. Set up an account
+
+1. Open the application using the local URL provided above.
+2. Navigate to the Sign Up page.
+3. Enter your account information and create an account.
+4. Complete the required profile and registration information.
+5. Log in using your registered credentials.
+6. Access the dashboard and features associated with your assigned role.
 
 
 ## Verify the main workflow
@@ -95,12 +102,12 @@ DIRECTIONS ON ACCOUNT SETUP HERE
 
 ## npm scripts
 
-npm run dev
-npm run lint
-npm run preview
-npm run build
-
-THESE ARE EXAMPLES!! Check what scripts we use
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Starts the Vite development server and automatically opens the login page (`/login`) in the browser. |
+| `npm run build` | Compiles TypeScript and generates an optimized production build using Vite. |
+| `npm run lint` | Runs ESLint across the project to identify code quality issues and enforce coding standards. |
+| `npm run preview` | Serves the production build locally for testing before deployment. |
 
 
 ## Firestore
